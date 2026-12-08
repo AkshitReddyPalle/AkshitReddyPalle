@@ -7,7 +7,9 @@
 
 ## About 🧑‍💻
 
-Graduate student passionate about machine learning and AI. I enjoy building end-to-end systems from data pipelines to deployed models and exploring how large language models and multimodal AI can solve real problems.
+I'm an AI Engineer with a master's degree in Data Science from George Washington University. I work on production AI applications involving LLMs, AI agents, RAG, MCP integrations, and backend systems.
+
+I'm particularly interested in building practical AI products that solve real-world problems.
 
 ## Education 🎓 
 
