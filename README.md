@@ -14,7 +14,7 @@ I'm particularly interested in building practical AI products that solve real-wo
 ## Education 🎓 
 
 **George Washington University** — M.S. in Data Science  
-*Expected: May 2026*
+*May 2026*
 
 ## Skills 🛠️
 
